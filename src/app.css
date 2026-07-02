@@ -1,0 +1,56 @@
+@import '@fontsource-variable/inter';
+@import 'tailwindcss';
+
+/* Class-based dark mode (toggled on <html class="dark">). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* --- Design tokens ------------------------------------------------------- */
+:root {
+	--bg: #ffffff;
+	--surface: #f7f7f8;
+	--fg: #18181b;
+	--muted: #6b7280;
+	--border: #e5e7eb;
+	--accent: #2563eb;
+	--accent-fg: #ffffff;
+}
+
+:root.dark {
+	--bg: #0b0c0e;
+	--surface: #141518;
+	--fg: #e7e7ea;
+	--muted: #9ca3af;
+	--border: #26272b;
+	--accent: #60a5fa;
+	--accent-fg: #0b0c0e;
+}
+
+/* Expose tokens as Tailwind color/font utilities (bg-bg, text-fg, ...). */
+@theme inline {
+	--color-bg: var(--bg);
+	--color-surface: var(--surface);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-border: var(--border);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* --- Base ---------------------------------------------------------------- */
+html {
+	scroll-padding-top: 5rem; /* offset for the sticky nav on anchor jumps */
+}
+
+body {
+	background-color: var(--bg);
+	color: var(--fg);
+	font-family: var(--font-sans);
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+}
+
+::selection {
+	background-color: var(--accent);
+	color: var(--accent-fg);
+}
