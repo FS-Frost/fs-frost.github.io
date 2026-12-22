@@ -101,7 +101,7 @@ export const en: Messages = {
 		groups: [
 			{
 				title: 'Languages',
-				items: ['Go', 'TypeScript', 'C# / .NET', 'PHP', 'JavaScript', 'SQL']
+				items: ['Go', 'Java', 'TypeScript', 'C# / .NET', 'PHP', 'JavaScript', 'SQL']
 			},
 			{
 				title: 'Frontend',
@@ -109,11 +109,26 @@ export const en: Messages = {
 			},
 			{
 				title: 'Backend',
-				items: ['REST APIs', 'ASP.NET', 'Node.js', 'Relational DBs (SQLite, MySQL, PostgreSQL)']
+				items: [
+					'REST APIs',
+					'Spring Boot',
+					'ASP.NET',
+					'Node.js',
+					'Relational DBs (SQLite, MySQL, PostgreSQL)'
+				]
 			},
 			{
 				title: 'DevOps & Cloud',
-				items: ['Docker', 'CI/CD', 'GitHub Actions', 'Kubernetes', 'Google Cloud', 'AWS', 'Linux']
+				items: [
+					'Docker',
+					'CI/CD',
+					'GitHub Actions',
+					'GitLab CI/CD',
+					'Kubernetes',
+					'Google Cloud',
+					'AWS',
+					'Linux'
+				]
 			},
 			{
 				title: 'AI',
@@ -160,6 +175,11 @@ export const en: Messages = {
 						name: 'Assessment processing',
 						description:
 							'Led the migration of score calculation from PHP to a concurrent Go service that scales with load, cutting processing time from minutes to seconds.'
+					},
+					{
+						name: 'Results integration',
+						description:
+							'Built in Java with Spring Boot the integration that shares assessment results with education platforms such as Alexia and Lirmi, with automated deployment through GitLab CI/CD pipelines.'
 					},
 					{
 						name: 'Índice Aptus',

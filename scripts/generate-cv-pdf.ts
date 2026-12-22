@@ -25,7 +25,7 @@ const css = `
 	body {
 		font-family: 'Inter CV', sans-serif;
 		color: #1a1a1a;
-		font-size: 9.2pt;
+		font-size: 10pt;
 		line-height: 1.2;
 	}
 	h1 {
@@ -50,6 +50,11 @@ const css = `
 	hr { display: none; }
 	em { color: #555; }
 	strong { color: #000; }
+	/* Two pages allowed: keep headings with their content and items whole. */
+	h2, h3 { break-after: avoid; }
+	h3 + p { break-after: avoid; }
+	li, p { break-inside: avoid; }
+	.keep { break-inside: avoid; }
 `;
 
 const pdf = await mdToPdf(
@@ -58,7 +63,7 @@ const pdf = await mdToPdf(
 		css,
 		pdf_options: {
 			format: 'A4',
-			margin: { top: '7mm', bottom: '7mm', left: '10mm', right: '10mm' },
+			margin: { top: '10mm', bottom: '10mm', left: '10mm', right: '10mm' },
 			printBackground: true
 		},
 		launch_options: { args: ['--no-sandbox'] },

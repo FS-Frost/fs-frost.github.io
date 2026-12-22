@@ -14,15 +14,15 @@ Ingeniero Civil en Computación e Informática con más de 10 años de experienc
 
 ## Habilidades técnicas
 
-**Lenguajes:** Go, TypeScript / JavaScript, PHP, C# / .NET, Python, C++, SQL, Lua
+**Lenguajes:** Go, Java, TypeScript / JavaScript, PHP, C# / .NET, Python, C++, SQL, Lua
 
 **Frontend:** Svelte, React, Tailwind, WebAssembly
 
-**Backend:** REST APIs, Go, Laravel, ASP.NET, Node.js
+**Backend:** REST APIs, Go, Spring Boot, Laravel, ASP.NET, Node.js
 
 **Bases de datos:** MySQL, PostgreSQL, Google Bigtable, MongoDB
 
-**DevOps y Cloud:** Docker, CI/CD, GitHub Actions, Kubernetes, Google Cloud (Cloud Run, Cloud Build, Cloud Tasks, Storage, Bigtable), AWS
+**DevOps y Cloud:** Docker, CI/CD, GitHub Actions, GitLab CI/CD, Kubernetes, Google Cloud (Cloud Run, Cloud Build, Cloud Tasks, Storage, Bigtable), AWS
 
 **IA:** Integración de LLMs (Google Gemini), agentes de IA, desarrollo de servidores MCP, prompt engineering
 
@@ -48,9 +48,12 @@ _Agosto 2019 – Actualidad_
 - **Aptus Corrector** — Desarrollé el motor de reconocimiento de respuestas con OpenCV y lo porté a C++ compilado a WebAssembly para corregir evaluaciones en el dispositivo, en una app de Android e iOS.
 - **Plataforma de Fluidez Lectora** — Lideré el desarrollo del backend en Go, frontend en Svelte y modelo matemático validado que calcula métricas de lectura (palabras por minuto, precisión) a partir de reconocimiento de voz con Deepgram.
 - **Procesamiento de evaluaciones** — Lideré la migración del cálculo de resultados desde PHP a un servicio concurrente en Go que escala según la carga, reduciendo el tiempo de procesamiento de minutos a segundos.
+- **Integración de resultados** — Desarrollé en Java con Spring Boot la integración que comparte los resultados de las evaluaciones con plataformas educativas como Alexia y Lirmi, con despliegue automatizado mediante pipelines de CI/CD en GitLab.
 - **Índice Aptus** — Diseñé e implementé el algoritmo que compara colegios ajustando por el Índice de Vulnerabilidad Escolar (IVE) y lo integré a la plataforma de resultados.
 - **Plataforma de Planificaciones** — Desarrollé el pipeline que procesa e ingesta las planificaciones de clase en PDF para que los docentes accedan a ellas en forma digital y sigan el progreso de sus estudiantes, con extracción de contenido mediante Google Gemini y un agente interactivo de IA para docentes.
 - **Videoteca** — Desarrollé el módulo de videos educativos del portal de materiales pedagógicos (listado, reproducción y gestión).
+
+<div class="keep">
 
 ### Ingeniero de Procesos | ANEPE — Laboratorio de Prospectiva y Simulación | Santiago, Chile
 
@@ -60,6 +63,8 @@ _2016 – 2018_
 - Mejoré procesos internos mediante simulaciones de escenarios nacionales e internacionales y la automatización de tareas operativas, con C#, R, JavaScript y Python.
 - Integración de la IA de IBM Watson para análisis cualitativo de textos.
 
+</div>
+
 ---
 
 ## Educación
@@ -67,6 +72,14 @@ _2016 – 2018_
 **Ingeniería Civil en Computación e Informática** | Universidad Mayor
 
 _2013 – 2018_
+
+---
+
+## Cursos y certificaciones
+
+**Curso de Scrum** | AgileScrum
+
+_2023_
 
 ---
 
