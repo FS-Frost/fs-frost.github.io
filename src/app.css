@@ -16,6 +16,7 @@
 }
 
 :root.dark {
+	color-scheme: dark;
 	--bg: #0b0c0e;
 	--surface: #16171b;
 	--fg: #f4f4f5;

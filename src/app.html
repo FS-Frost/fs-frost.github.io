@@ -4,20 +4,18 @@
 		<meta charset="utf-8" />
 		<link rel="icon" href="%sveltekit.assets%/favicon.svg" type="image/svg+xml" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="color-scheme" content="light dark" />
+		<meta name="color-scheme" content="light" />
 		<meta
 			name="description"
 			content="Eduardo Hinojosa (FS-Frost) — Full Stack Developer, entusiasta de DevOps y AI, radicado en Santiago, Chile."
 		/>
 		<script>
-			// Anti-FOUC: apply the saved (or system) theme and saved font size
+			// Anti-FOUC: apply the saved theme (light unless the user chose dark) and saved font size
 			// before first paint.
 			(function () {
 				try {
 					var stored = localStorage.getItem('theme');
-					var dark = stored
-						? stored === 'dark'
-						: window.matchMedia('(prefers-color-scheme: dark)').matches;
+					var dark = stored === 'dark'; // light by default, ignores the system
 					document.documentElement.classList.toggle('dark', dark);
 
 					var fs = localStorage.getItem('fontScale');
