@@ -16,3 +16,5 @@ static/cv.pdf
 .env
 .env.*
 !.env.example
+
+temp
