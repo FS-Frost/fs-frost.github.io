@@ -116,6 +116,7 @@ export const es: Messages = {
 				items: [
 					'REST APIs',
 					'Spring Boot',
+					'Laravel',
 					'ASP.NET',
 					'Node.js',
 					'Bases de datos relacionales (SQLite, MySQL, PostgreSQL)'
@@ -140,10 +141,15 @@ export const es: Messages = {
 					'Integración de LLM (Google Gemini)',
 					'Agentes de AI',
 					'Servidores MCP',
+					'Herramientas de IA para programación (Claude Code)',
 					'Prompt engineering',
 					'Visión por computador (OpenCV)',
 					'Reconocimiento de voz (Deepgram)'
 				]
+			},
+			{
+				title: 'Metodologías',
+				items: ['Scrum / ágil', 'Cascada']
 			}
 		]
 	},
@@ -158,7 +164,7 @@ export const es: Messages = {
 				role: 'Ingeniero de Software',
 				period: 'Agosto 2019 – Actualidad',
 				summary:
-					'Desarrollo aplicaciones web full-stack: soluciones académicas usadas por más de 2400 colegios, docentes y directivos, y herramientas para la mejora de procesos internos, con foco en código mantenible, automatización y despliegues confiables. Uso Kubernetes para escalar sistemas y migrarlos entre proveedores de nube (AWS y Google Cloud Platform).',
+					'Desarrollo aplicaciones web full-stack: soluciones académicas usadas por más de 2400 colegios, docentes y directivos, y herramientas para la mejora de procesos internos, con foco en código mantenible, automatización y despliegues confiables. Mantengo las plataformas web principales en PHP (Laravel, CakePHP), integradas con SAP y Salesforce. Uso Kubernetes para escalar sistemas y migrarlos entre proveedores de nube (AWS y Google Cloud Platform).',
 				highlights: [
 					{
 						name: 'Prueba en Línea',
@@ -183,7 +189,7 @@ export const es: Messages = {
 					{
 						name: 'Integración de resultados',
 						description:
-							'Desarrollé en Java con Spring Boot la integración que comparte los resultados de las evaluaciones con plataformas educativas como Alexia y Lirmi, con despliegue automatizado mediante pipelines de CI/CD en GitLab.'
+							'Desarrollé en Java con Spring Boot el microservicio de integración que comparte los resultados de las evaluaciones con plataformas educativas como Alexia y Lirmi, con despliegue automatizado mediante pipelines de CI/CD en GitLab.'
 					},
 					{
 						name: 'Índice Aptus',

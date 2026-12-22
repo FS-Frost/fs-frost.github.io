@@ -112,6 +112,7 @@ export const en: Messages = {
 				items: [
 					'REST APIs',
 					'Spring Boot',
+					'Laravel',
 					'ASP.NET',
 					'Node.js',
 					'Relational DBs (SQLite, MySQL, PostgreSQL)'
@@ -136,10 +137,15 @@ export const en: Messages = {
 					'LLM integration (Google Gemini)',
 					'AI agents',
 					'MCP servers',
+					'AI coding tools (Claude Code)',
 					'Prompt engineering',
 					'Computer vision (OpenCV)',
 					'Speech recognition (Deepgram)'
 				]
+			},
+			{
+				title: 'Methodologies',
+				items: ['Scrum / Agile', 'Waterfall']
 			}
 		]
 	},
@@ -154,7 +160,7 @@ export const en: Messages = {
 				role: 'Software Engineer',
 				period: 'August 2019 – Present',
 				summary:
-					'I develop full-stack web applications: academic solutions used by more than 2,400 schools, their teachers, and administrators, along with tools to improve internal processes, with a focus on maintainable code, automation, and reliable deployments. I use Kubernetes to scale systems and migrate them between cloud providers (AWS and Google Cloud Platform).',
+					'I develop full-stack web applications: academic solutions used by more than 2,400 schools, their teachers, and administrators, along with tools to improve internal processes, with a focus on maintainable code, automation, and reliable deployments. I maintain the main web platforms in PHP (Laravel, CakePHP), integrated with SAP and Salesforce. I use Kubernetes to scale systems and migrate them between cloud providers (AWS and Google Cloud Platform).',
 				highlights: [
 					{
 						name: 'Prueba en Línea',
@@ -179,7 +185,7 @@ export const en: Messages = {
 					{
 						name: 'Results integration',
 						description:
-							'Built in Java with Spring Boot the integration that shares assessment results with education platforms such as Alexia and Lirmi, with automated deployment through GitLab CI/CD pipelines.'
+							'Built in Java with Spring Boot the integration microservice that shares assessment results with education platforms such as Alexia and Lirmi, with automated deployment through GitLab CI/CD pipelines.'
 					},
 					{
 						name: 'Índice Aptus',
