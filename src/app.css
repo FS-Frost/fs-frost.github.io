@@ -9,18 +9,18 @@
 	--bg: #ffffff;
 	--surface: #f7f7f8;
 	--fg: #18181b;
-	--muted: #6b7280;
-	--border: #e5e7eb;
+	--muted: #52525b;
+	--border: #c9cad1;
 	--accent: #2563eb;
 	--accent-fg: #ffffff;
 }
 
 :root.dark {
 	--bg: #0b0c0e;
-	--surface: #141518;
-	--fg: #e7e7ea;
-	--muted: #9ca3af;
-	--border: #26272b;
+	--surface: #16171b;
+	--fg: #f4f4f5;
+	--muted: #b3b3bc;
+	--border: #3b3c43;
 	--accent: #60a5fa;
 	--accent-fg: #0b0c0e;
 }
@@ -53,4 +53,40 @@ body {
 ::selection {
 	background-color: var(--accent);
 	color: var(--accent-fg);
+}
+
+/* Visible keyboard-focus ring on every interactive element. */
+:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 2px;
+	border-radius: 2px;
+}
+
+/* Load-in intro: staggered fade-up for above-the-fold content (hero). Pure
+   CSS so it runs on first paint with no flash; disabled by the reduced-motion
+   block below (its `!important` beats this rule's specificity). */
+@keyframes intro-up {
+	from {
+		opacity: 0;
+		transform: translateY(10px);
+	}
+}
+
+.intro {
+	animation: intro-up 600ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Respect users who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto !important;
+	}
+
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
 }

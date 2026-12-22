@@ -2,8 +2,11 @@
 	import { ExternalLink } from '@lucide/svelte';
 	import GithubIcon from './icons/GithubIcon.svelte';
 	import type { Project } from '$lib/data/projects';
+	import { t } from '$lib/lang.svelte';
 
 	let { project }: { project: Project } = $props();
+
+	const description = $derived(t().projects.items[project.id]?.description ?? '');
 </script>
 
 <article
@@ -17,8 +20,8 @@
 				target="_blank"
 				rel="noopener noreferrer"
 				class="transition-colors hover:text-fg"
-				aria-label={`${project.name} source on GitHub`}
-				title="Source"
+				aria-label={t().projects.sourceAria(project.name)}
+				title={t().projects.source}
 			>
 				<GithubIcon size={18} />
 			</a>
@@ -28,22 +31,20 @@
 					target="_blank"
 					rel="noopener noreferrer"
 					class="transition-colors hover:text-fg"
-					aria-label={`${project.name} live demo`}
-					title="Live demo"
+					aria-label={t().projects.liveAria(project.name)}
+					title={t().projects.liveDemo}
 				>
-					<ExternalLink size={18} />
+					<ExternalLink size={18} aria-hidden="true" />
 				</a>
 			{/if}
 		</div>
 	</div>
 
-	<p class="mt-2 flex-1 text-sm leading-relaxed text-muted">{project.description}</p>
+	<p class="mt-2 flex-1 text-sm leading-relaxed text-muted">{description}</p>
 
 	<ul class="mt-4 flex flex-wrap gap-1.5">
 		{#each project.stack as tech (tech)}
-			<li
-				class="rounded border border-border px-2 py-0.5 text-xs font-medium text-fg/70"
-			>
+			<li class="rounded border border-border px-2 py-0.5 text-xs font-medium text-muted">
 				{tech}
 			</li>
 		{/each}

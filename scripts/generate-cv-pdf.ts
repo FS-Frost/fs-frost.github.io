@@ -11,27 +11,27 @@ const css = `
 	body {
 		font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
 		color: #1a1a1a;
-		font-size: 11pt;
-		line-height: 1.5;
+		font-size: 9.5pt;
+		line-height: 1.2;
 	}
 	h1 {
-		font-size: 22pt;
-		margin: 0 0 4px;
+		font-size: 17pt;
+		margin: 0 0 2px;
 		letter-spacing: -0.01em;
 	}
 	h2 {
-		font-size: 13pt;
-		margin: 22px 0 8px;
-		padding-bottom: 4px;
+		font-size: 11pt;
+		margin: 8px 0 3px;
+		padding-bottom: 2px;
 		border-bottom: 1px solid #e2e2e2;
 	}
 	h3 {
-		font-size: 11.5pt;
-		margin: 14px 0 2px;
+		font-size: 10pt;
+		margin: 6px 0 1px;
 	}
-	p { margin: 6px 0; }
-	ul { margin: 6px 0; padding-left: 20px; }
-	li { margin: 3px 0; }
+	p { margin: 2px 0; }
+	ul { margin: 2px 0; padding-left: 16px; }
+	li { margin: 0.5px 0; }
 	a { color: #2563eb; text-decoration: none; }
 	hr { display: none; }
 	em { color: #555; }
@@ -44,7 +44,7 @@ const pdf = await mdToPdf(
 		css,
 		pdf_options: {
 			format: 'A4',
-			margin: { top: '18mm', bottom: '18mm', left: '18mm', right: '18mm' },
+			margin: { top: '7mm', bottom: '7mm', left: '10mm', right: '10mm' },
 			printBackground: true
 		},
 		launch_options: { args: ['--no-sandbox'] },

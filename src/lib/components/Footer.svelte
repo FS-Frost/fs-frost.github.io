@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { profile } from '$lib/data/profile';
+	import { t } from '$lib/lang.svelte';
 
 	const year = new Date().getFullYear();
 </script>
@@ -11,17 +12,17 @@
 		<p>© {year} {profile.name} · {profile.alias}</p>
 
 		<div class="flex items-center gap-4">
-			{#each profile.socials as social (social.label)}
+			{#each profile.socials as social (social.key)}
 				<a
 					href={social.href}
 					target="_blank"
 					rel="noopener noreferrer"
 					class="transition-colors hover:text-fg"
 				>
-					{social.label}
+					{t().profile.socials[social.key]}
 				</a>
 			{/each}
 		</div>
 	</div>
-	<p class="pb-6 text-center text-xs text-muted/70">Built with SvelteKit & Tailwind CSS.</p>
+	<p class="pb-6 text-center text-xs text-muted">{t().footer.builtWith}</p>
 </footer>

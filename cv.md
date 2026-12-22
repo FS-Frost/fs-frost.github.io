@@ -1,66 +1,64 @@
 # Eduardo Hinojosa
 
-**Full Stack Developer**
+**Software Engineer (Full Stack)**. Santiago, Chile | [fs-frost.github.io](https://fs-frost.github.io)
 
 [eduardo.hinojosa.segovia@gmail.com](mailto:eduardo.hinojosa.segovia@gmail.com) | [linkedin.com/in/eduardo-alberto-hinojosa-segovia](https://www.linkedin.com/in/eduardo-alberto-hinojosa-segovia-68343185) | [github.com/FS-Frost](https://github.com/FS-Frost)
 
-Santiago, Chile
+---
+
+## Resumen profesional
+
+Ingeniero Civil en Computación e Informática con más de 10 años de experiencia en desarrollo de software full-stack, con foco en backend en Go, plataformas web en Svelte y React y microservicios sobre Google Cloud. He liderado el desarrollo de productos educativos usados por más de 2400 colegios en todo Chile: evaluaciones en línea, corrección de pruebas con visión por computador (OpenCV y C++ compilado a WebAssembly) y evaluación de fluidez lectora con reconocimiento de voz. Transformo ideas en soluciones a la medida y mantenibles que resuelven problemas reales, con fuerte interés en DevOps e IA.
 
 ---
 
-## Resumen Profesional
+## Habilidades técnicas
 
-Titulado en Ingeniería Civil en Computación e Informática con enfoque full-stack y fuerte interés en DevOps e inteligencia artificial. Desarrollo en las áreas de gestión de proyectos y desarrollo de software, transformando ideas en herramientas web rápidas, minimalistas y útiles que resuelven problemas reales. Trabajo con Go, TypeScript, C# / .NET y PHP, y publico la mayoría de mis proyectos como aplicaciones web estáticas construidas con Svelte. Habilidades de comunicación efectiva dentro de una organización e iniciativa en la toma de decisiones, con capacidad de trabajo en equipos multidisciplinares.
+**Lenguajes:** Go, TypeScript / JavaScript, PHP, C# / .NET, Python, C++, SQL, Lua
 
----
+**Frontend:** Svelte, React, Tailwind, WebAssembly
 
-## Habilidades Técnicas
+**Backend:** REST APIs, Go, Laravel, ASP.NET, Node.js
 
-**Lenguajes:** Go, TypeScript, C# / .NET, PHP, JavaScript, Python, R, Lua, SQL
+**Bases de datos:** MySQL, PostgreSQL, Google Bigtable, MongoDB
 
-**Frontend:** Svelte / SvelteKit, Tailwind CSS, HTML & CSS, Vite, WPF / Windows Forms (C#), Java Swing
+**DevOps y Cloud:** Docker, CI/CD, GitHub Actions, Kubernetes, Google Cloud (Cloud Run, Cloud Build, Cloud Tasks, Storage, Bigtable), AWS
 
-**Backend:** REST APIs, ASP.NET, Node.js, ADO.NET / Entity Framework
+**IA:** Integración de LLMs (Google Gemini), agentes de IA, desarrollo de servidores MCP, prompt engineering
 
-**Bases de datos:** SQLite, MySQL, MariaDB, PostgreSQL
+**Visión y voz:** Visión por computador (OpenCV), reconocimiento de voz (Deepgram, Speech-to-Text)
 
-**DevOps & Cloud:** Docker, CI/CD, GitHub Actions, Linux
-
-**IA & Análisis de datos:** Integración de LLMs, prompt engineering, IBM Watson API, ATLAS.ti, NodeXL, RStudio
-
-**Herramientas:** Git / GitHub, Visual Studio, Microsoft Project
+**Testing y herramientas:** Playwright, k6, OpenAPI / Swagger
 
 ---
 
-## Experiencia Profesional
+## Experiencia profesional
 
 ### Software Engineer | Aptus Chile | Santiago, Chile
 
-_Actualidad_
+_Agosto 2019 – Actualidad_
 
-- Desarrollo full-stack de aplicaciones web internas y de cara al cliente.
-- Enfoque en código mantenible, automatización de procesos y despliegues confiables.
-- Integración de servicios y APIs, con especial atención a la calidad y escalabilidad.
+- Desarrollo full-stack de aplicaciones web internas y de cara al cliente para colegios, docentes y directivos, con foco en código mantenible, integración de APIs y calidad.
+- Microservicios en Go sobre Google Cloud (Cloud Run, Cloud Tasks, Storage, Bigtable) y plataformas web en Svelte y React, con automatización de procesos y despliegues confiables.
+- Uso de Kubernetes para escalar sistemas y migrarlos entre proveedores de nube (AWS y Google Cloud Platform).
 
-### Investigador | ANEPE — Laboratorio de Prospectiva y Simulación | Santiago, Chile
+**Proyectos destacados:**
 
-_Octubre 2017 – Diciembre 2018_
+- **Prueba en Línea** — Desarrollé la plataforma de evaluaciones en línea para toda la red de colegios durante la pandemia de 2020, con un backend de datos de alto tráfico sobre Google Bigtable validado con pruebas de carga en k6.
+- **Aptus Corrector** — Desarrollé el motor de reconocimiento de respuestas con OpenCV y lo porté a C++ compilado a WebAssembly para corregir evaluaciones en el dispositivo, en una app de Android e iOS.
+- **Plataforma de Fluidez Lectora** — Lideré el desarrollo del backend en Go, frontend en Svelte y modelo matemático validado que calcula métricas de lectura (palabras por minuto, precisión) a partir de reconocimiento de voz con Deepgram.
+- **Procesamiento de evaluaciones** — Lideré la migración del cálculo de resultados desde PHP a un servicio concurrente en Go que escala según la carga, reduciendo el tiempo de procesamiento de minutos a segundos.
+- **Índice Aptus** — Diseñé e implementé el algoritmo que compara colegios ajustando por el Índice de Vulnerabilidad Escolar (IVE) y lo integré a la plataforma de resultados.
+- **Plataforma de Planificaciones** — Desarrollé el pipeline que procesa e ingesta las planificaciones de clase en PDF para que los docentes accedan a ellas en forma digital y sigan el progreso de sus estudiantes, con extracción de contenido mediante Google Gemini y un agente interactivo de IA para docentes.
+- **Videoteca** — Desarrollé el módulo de videos educativos del portal de materiales pedagógicos (listado, reproducción y gestión).
+
+### Ingeniero de Procesos | ANEPE — Laboratorio de Prospectiva y Simulación | Santiago, Chile
+
+_2016 – 2018_
 
 - Investigaciones en inteligencia artificial y ciberseguridad aplicadas a la seguridad y defensa de Chile en el contexto político-estratégico.
-- Simulaciones de escenarios nacionales e internacionales, apoyadas en desarrollos de software con C#, R, JavaScript y Python.
-- Creación de herramientas para automatizar y escalar simulaciones y análisis de datos.
-- Uso de la API de Watson (IBM) para análisis cualitativo sobre textos.
-
----
-
-## Proyectos Destacados
-
-- **[sql-playground](https://github.com/FS-Frost/sql-playground)** — Editor SQL en el navegador para escribir y probar consultas contra SQLite compilado a WebAssembly, sin backend. · Svelte, TypeScript, SQLite, WASM · [Demo](https://fs-frost.github.io/sql-playground/)
-- **[mai-chat](https://github.com/FS-Frost/mai-chat)** — Aplicación de chat con IA para conversar con modelos de lenguaje desde el navegador. · Svelte, TypeScript, AI · [Demo](https://fs-frost.github.io/mai-chat/)
-- **[mai-tools](https://github.com/FS-Frost/mai-tools)** — Colección de utilidades web minimalistas de un solo propósito, rápidas y sin dependencias. · SvelteKit, TypeScript, Tailwind · [Demo](https://fs-frost.github.io/mai-tools/)
-- **[json2openapi](https://github.com/FS-Frost/json2openapi)** — Genera una especificación OpenAPI a partir de un objeto JSON, directamente en el navegador. · Svelte, TypeScript, OpenAPI · [Demo](https://fs-frost.github.io/json2openapi/)
-- **[dictionary](https://github.com/FS-Frost/dictionary)** — Diccionario web rápido para búsquedas ágiles de palabras. · Svelte, TypeScript · [Demo](https://fs-frost.github.io/dictionary/)
-- **[asu-regex-js](https://github.com/FS-Frost/asu-regex-js)** — Parser de subtítulos Advanced SubStation Alpha (ASS/SSA) escrito en TypeScript para entornos JS. · TypeScript, Regex, Subtítulos
+- Mejoré procesos internos mediante simulaciones de escenarios nacionales e internacionales y la automatización de tareas operativas, con C#, R, JavaScript y Python.
+- Integración de la IA de IBM Watson para análisis cualitativo de textos.
 
 ---
 
