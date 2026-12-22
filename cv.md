@@ -1,6 +1,6 @@
 # Eduardo Hinojosa
 
-**Software Engineer (Full Stack)**. Santiago, Chile | [fs-frost.github.io](https://fs-frost.github.io)
+**Software Engineer (Full Stack)**. Santiago, Chile | [+56 9 3427 0174](tel:+56934270174) | [fs-frost.github.io](https://fs-frost.github.io)
 
 [eduardo.hinojosa.segovia@gmail.com](mailto:eduardo.hinojosa.segovia@gmail.com) | [linkedin.com/in/eduardo-alberto-hinojosa-segovia](https://www.linkedin.com/in/eduardo-alberto-hinojosa-segovia-68343185) | [github.com/FS-Frost](https://github.com/FS-Frost)
 
