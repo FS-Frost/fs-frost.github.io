@@ -1,17 +1,31 @@
 import { mdToPdf } from 'md-to-pdf';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
+import { readFileSync } from 'node:fs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const source = resolve(root, 'cv.md');
 const dest = resolve(root, 'static/cv.pdf');
 
+// Embed Inter so the PDF lays out the same everywhere. CI (Ubuntu) has no
+// Inter or Segoe UI, and its wider fallback font pushed the CV to two pages.
+const fontDir = resolve(root, 'node_modules/@fontsource-variable/inter/files');
+const fontFace = (file: string, style: string) => `
+	@font-face {
+		font-family: 'Inter CV';
+		font-style: ${style};
+		font-weight: 100 900;
+		src: url(data:font/woff2;base64,${readFileSync(resolve(fontDir, file)).toString('base64')}) format('woff2');
+	}`;
+
 const css = `
+	${fontFace('inter-latin-wght-normal.woff2', 'normal')}
+	${fontFace('inter-latin-wght-italic.woff2', 'italic')}
 	* { box-sizing: border-box; }
 	body {
-		font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+		font-family: 'Inter CV', sans-serif;
 		color: #1a1a1a;
-		font-size: 9.5pt;
+		font-size: 9.2pt;
 		line-height: 1.2;
 	}
 	h1 {
