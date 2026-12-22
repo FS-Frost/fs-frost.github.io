@@ -18,7 +18,7 @@ Ingeniero Civil en Computación e Informática con más de 10 años de experienc
 
 **Frontend:** Svelte, React, Tailwind, WebAssembly
 
-**Backend:** REST APIs, Go, Spring Boot, Laravel, ASP.NET, Node.js
+**Backend:** REST APIs, Spring Boot, Go, Laravel, ASP.NET, Node.js
 
 **Bases de datos:** MySQL, PostgreSQL, Google Bigtable, MongoDB
 
