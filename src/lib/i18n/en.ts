@@ -65,10 +65,6 @@ export const en: Messages = {
 				description:
 					'Office suite that runs in the browser: documents, spreadsheets with ~400 functions, presentations and a PDF viewer. Opens and saves .docx, .xlsx and .pptx, works offline and includes a Gemini assistant.'
 			},
-			vision: {
-				description:
-					'3D room scanner using the phone camera: builds a full-color mesh in a Web Worker that you can walk through in the browser and export to .glb.'
-			},
 			sensei: {
 				description:
 					'Platform to learn to read Japanese from Spanish: spaced repetition (FSRS), SQLite in WebAssembly stored in the browser, a Gemini tutor, and PC-to-phone sync over ultrasound.'
@@ -85,9 +81,13 @@ export const en: Messages = {
 				description:
 					'In-browser SQL editor to write and test queries against SQLite, compiled to WebAssembly. No backend required.'
 			},
-			asu: {
+			'qr-detector': {
 				description:
-					"Tools to automate SubStation Alpha (ASS) subtitle processing, backed by a TypeScript library published on JSR as @fs-frost/asu. A project I've maintained since 2014, when it started in C#."
+					'Scan QR codes and barcodes from your camera or images. Works offline; nothing leaves your device.'
+			},
+			excel2json: {
+				description:
+					'Convert and edit Excel, CSV and JSON in the browser: multiple sheets, editable grid, offline PWA.'
 			},
 			skills: {
 				description:

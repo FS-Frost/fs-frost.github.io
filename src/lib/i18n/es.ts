@@ -69,10 +69,6 @@ export const es: Messages = {
 				description:
 					'Suite ofimática que corre en el navegador: documentos, hojas de cálculo con ~400 funciones, presentaciones y visor de PDF. Abre y guarda .docx, .xlsx y .pptx, funciona sin conexión e incluye un asistente con Gemini.'
 			},
-			vision: {
-				description:
-					'Escáner 3D de habitaciones con la cámara del teléfono: construye una malla con color real en un Web Worker, que se puede recorrer en el navegador y exportar a .glb.'
-			},
 			sensei: {
 				description:
 					'Plataforma para aprender a leer japonés desde el español: repetición espaciada (FSRS), SQLite en WebAssembly guardado en el navegador, tutor con Gemini y sincronización entre PC y teléfono por ultrasonido.'
@@ -89,9 +85,13 @@ export const es: Messages = {
 				description:
 					'Editor SQL en el navegador para escribir y probar consultas contra SQLite, compilado a WebAssembly. No requiere backend.'
 			},
-			asu: {
+			'qr-detector': {
 				description:
-					'Herramientas para automatizar subtítulos SubStation Alpha (ASS), con su librería en TypeScript publicada en JSR como @fs-frost/asu. Un proyecto que mantengo desde 2014, cuando empezó en C#.'
+					'Escanea códigos QR y de barras desde la cámara o imágenes. Funciona sin conexión; nada sale de tu equipo.'
+			},
+			excel2json: {
+				description:
+					'Convierte y edita Excel, CSV y JSON en el navegador: varias hojas, grilla editable, PWA sin conexión.'
 			},
 			skills: {
 				description:

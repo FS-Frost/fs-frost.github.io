@@ -21,14 +21,6 @@ export const projects: Project[] = [
 		featured: true
 	},
 	{
-		id: 'vision',
-		name: 'vision',
-		stack: ['JavaScript', 'WebXR', 'WebGPU', '3D'],
-		repoUrl: 'https://github.com/FS-Frost/vision',
-		liveUrl: 'https://fs-frost.github.io/vision/',
-		featured: true
-	},
-	{
 		id: 'sensei',
 		name: 'sensei',
 		stack: ['SvelteKit', 'SQLite', 'WASM', 'AI'],
@@ -61,11 +53,19 @@ export const projects: Project[] = [
 		featured: true
 	},
 	{
-		id: 'asu',
-		name: 'asu',
-		stack: ['Svelte', 'TypeScript', 'JSR', 'Subtitles'],
-		repoUrl: 'https://github.com/FS-Frost/asu-web',
-		liveUrl: 'https://fs-frost.github.io/asu-web/',
+		id: 'qr-detector',
+		name: 'qr-detector',
+		stack: ['Svelte', 'TypeScript', 'PWA', 'WASM'],
+		repoUrl: 'https://github.com/FS-Frost/qr-detector',
+		liveUrl: 'https://fs-frost.github.io/qr-detector/',
+		featured: true
+	},
+	{
+		id: 'excel2json',
+		name: 'excel2json',
+		stack: ['Svelte', 'TypeScript', 'PWA'],
+		repoUrl: 'https://github.com/FS-Frost/excel2json',
+		liveUrl: 'https://fs-frost.github.io/excel2json/',
 		featured: true
 	},
 	{
